@@ -8,8 +8,8 @@
 - **Dispatch ~~Dashboard~~** → The area of the Platform where a Dispatcher can create, cancel, modify and assign Tasks and Orders to Couriers.
 - **Dashboard<sup>1</sup>** → The area of the Platform where an Admin can see overall stats regarding Tasks and Orders.
 - **Live orders ~~Dashboard~~** → This area is for viewing Orders coming in Live on the Platform. Live orders can be viewed in two ways: **overview** where you can view Live Orders from all Shops at once and **regular view** where you can view Live Orders from an individual Shop.
-- **Store<sup>2</sup>** → Store is a Business account on the Platform where a Client can create Orders. A Store is also referred to as **Backoffice**, meaning it's not visible on the Homepage of an Instance and Customers cannot purchase products online from a Store.
-- **Shop ~~Restaurant~~** → Shop is a Business account on the Platform where Customers can place online Orders from a selection of Products and pay online. A Shop is visible on the Homepage of an Instance.  A Shop can be anything from *food*, to *clothes*, to *jewelry*, to *homeware* and so on.
+- **Store<sup>2</sup>** → Store is a Business account on the Platform where a Store owner can create Orders. Sometimes a Store is referred to as **Backoffice**, meaning it's not visible on the Homepage of an Instance and Customers cannot purchase products online from a Store. A Store is also known as a Client.
+- **Shop ~~Restaurant~~** → Shop is a Business account on the Platform where Customers can place online Orders from a selection of Products and pay online. A Shop is visible on the Homepage of an Instance.  A Shop can be anything from *food*, to *clothes*, to *jewelry*, to *homeware* and so on. A shop is also known as a Client.
 - **Task** → A Task is an action created by an Admin or Dispatcher and fulfilled by a Courier. A Task can be a Pick-up or a Drop-off. Each task has a unique ID.
   - **Pick-up** → A Pick-up is a Task. It can exist as an individual action or be part of an Order.
   - **Drop-off** → A Drop-off is a Task. It can exist as an individual action or be part of an Order.
@@ -30,7 +30,7 @@
 
 ## Additional terminology
 - **Backoffice** → A Store account that can be accessed by a Store owner.
-- **Client** → Referring to a Client of the Coop. A Client can be a Store/Store owner or a Shop/Shop ownner.
+- **Client** → Referring to a Client of the Coop. A Client can be a Store/Store owner or a Shop/Shop owner.
 - **Delivery** → Informally referred to an Order.
 
 ---
