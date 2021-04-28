@@ -31,6 +31,7 @@
 ## Additional terminology
 - **Backoffice** → A Store account that can be accessed by a Store owner.
 - **Client** → Referring to a Client of the Coop. A Client can be a Store/Store owner or a Shop/Shop ownner.
+- **Delivery** → Informally referred to an Order.
 
 ---
 <sup>1</sup> The Dashboard is being developed.  
