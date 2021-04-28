@@ -37,5 +37,5 @@
 ---
 <sup>1</sup> The Dashboard is being developed.  
 <sup>2</sup> Mex suggested that we determine our own schema if needed and not follow Schema.org 100%. In that regard, I believe we should keep `Store` as the term for Backoffice accounts.  
-<sup>3</sup> This User is yet to be created on the Platform.
+<sup>3</sup> This User is yet to be created on the Platform.  
 <sup>4</sup> Delivery shouldn't be used to refer to a Drop-off.
