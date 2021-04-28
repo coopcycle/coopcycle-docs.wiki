@@ -11,8 +11,8 @@
 - **Store<sup>2</sup>** → Store is a Business account on the Platform where a Store owner can create Orders. Sometimes a Store is referred to as **Backoffice**, meaning it's not visible on the Homepage of an Instance and Customers cannot purchase products online from a Store. A Store is also known as a Client.
 - **Shop ~~Restaurant~~** → Shop is a Business account on the Platform where Customers can place online Orders from a selection of Products and pay online. A Shop is visible on the Homepage of an Instance.  A Shop can be anything from *food*, to *clothes*, to *jewelry*, to *homeware* and so on. A shop is also known as a Client.
 - **Task** → A Task is an action created by an Admin or Dispatcher and fulfilled by a Courier. A Task can be a Pick-up or a Drop-off. Each task has a unique ID.
-  - **Pick-up** → A Pick-up is a Task. It can exist as an individual action or be part of an Order.
-  - **Drop-off** → A Drop-off is a Task. It can exist as an individual action or be part of an Order.
+  - **Pick-up** → A Pick-up is a Task. It can exist as an individual action or be part of an Order. A Pick-up is also known as a **Collection**.  
+  - **Drop-off<sup>4</sup>** → A Drop-off is a Task. It can exist as an individual action or be part of an Order.  
 - **Order** → An Order is a grouping of two Tasks (one Pick-up and one Drop-off). An Order can be created by an Admin, Store client or a Customer. Each Order has a unique ID unrelated to the IDs of each Task.
 
 ## Users
@@ -31,10 +31,11 @@
 ## Additional terminology
 - **Backoffice** → A Store account that can be accessed by a Store owner.
 - **Client** → Referring to a Client of the Coop. A Client can be a Store/Store owner or a Shop/Shop owner.
-- **Delivery** → Informally referring to an Order.
+- **Delivery** → Informally referring to an Order. 
 - **Rider** → Informally referring to a Courier.
 
 ---
 <sup>1</sup> The Dashboard is being developed.  
 <sup>2</sup> Mex suggested that we determine our own schema if needed and not follow Schema.org 100%. In that regard, I believe we should keep `Store` as the term for Backoffice accounts.  
 <sup>3</sup> This User is yet to be created on the Platform.
+<sup>4</sup> Delivery shouldn't be used to refer to a Drop-off.
