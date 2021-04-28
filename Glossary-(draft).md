@@ -1,4 +1,3 @@
-# Glossary Docs (draft)
 > This is a Glossary to help you navigate and understand the different terminology within the [CoopCycle docs](https://docs.coopcycle.org/en/).  
 
 ## Platform
