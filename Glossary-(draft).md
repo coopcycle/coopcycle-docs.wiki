@@ -19,7 +19,7 @@
 - **User/s** → Any kind of user that has log in details and can utilise the platform.  
 - **Admin** → A User that has full access to the Platform, usually members of a Coop.  
 - **Dispatcher<sup>3</sup>** →  A User that has access to the Dispatch being able to create, cancel, modify and assign Tasks and Orders. A Dispatcher also has access to the overall Dashboard and Shop Dashboard.  
-- **Courier** → A User that can receive and fulfill Orders.  
+- **Courier** → A User that can receive and fulfill Orders. A Courier can also be referred to as a **Rider**.
 - **Store owner** → A User that is a Store owner and can place orders on their Store account.  A Store owner is also referred to as a **Client**.  
 - **Shop owner** → A User that is a Shop owner where Customers can purchase and pay online the products of a Shop.  A Shop owner is also referred to as a **Client**.  
 - **Customer** → A User that can purchase products from a Shop and pay online.  
@@ -31,7 +31,8 @@
 ## Additional terminology
 - **Backoffice** → A Store account that can be accessed by a Store owner.
 - **Client** → Referring to a Client of the Coop. A Client can be a Store/Store owner or a Shop/Shop owner.
-- **Delivery** → Informally referred to an Order.
+- **Delivery** → Informally referring to an Order.
+- **Rider** → Informally referring to a Courier.
 
 ---
 <sup>1</sup> The Dashboard is being developed.  
