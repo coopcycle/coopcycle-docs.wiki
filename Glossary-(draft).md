@@ -4,7 +4,8 @@
 
 - **Platform** → the logistics software developed by CoopCycle and used by **Coops**, **Clients** and **Customers** to fulfill and create **Orders**, purchase products or book **Deliveries**.
 - **App** → The mobile app (Android and iPhone) where the **Platform** can be accessed by its different **Users**.
-- **Instance** → An Instance is the fully-fledged CoopCycle platform local to each **Coop**.
+- **Settings** → The section where you can configure the settings of an **Instance**.  
+- **Instance** → An Instance is the fully-fledged CoopCycle platform local to each **Coop**.  
 - **Dispatch ~~Admin dashboard~~** → The area of the **Platform** where a **Dispatcher** can create, cancel, modify and assign **Tasks** and **Orders** to **Couriers**.
 - **Dashboard<sup>1</sup>** → The area of the **Platform** where an **Admin** can see overall stats regarding **Tasks** and **Orders**.
 - **Live orders ~~Dashboard~~** → This area is for viewing **Orders** coming in Live on the **Platform**. Live orders can be viewed in two ways: **Overview** where you can view Live Orders from all **Shops** at once and **Regular view** where you can view Live orders from an individual **Shop**.
