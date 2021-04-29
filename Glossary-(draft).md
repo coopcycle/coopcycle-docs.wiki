@@ -8,8 +8,8 @@
 - **Instance** → An Instance is the fully-fledged CoopCycle platform local to each **Coop**.  
 - **Dispatch ~~Admin dashboard~~** → The area of the **Platform** where a **Dispatcher** can create, cancel, modify and assign **Tasks** and **Orders** to **Couriers**.
 - **Dashboard<sup>1</sup>** → The area of the **Platform** where an **Admin** can see overall stats regarding **Tasks** and **Orders**.
-- **Live orders ~~Dashboard~~** → This area is for viewing **Orders** coming in Live on the **Platform**. Live orders can be viewed in two ways: **Overview** where you can view Live Orders from all **Shops** at once and **Regular view** where you can view Live orders from an individual **Shop**.
-- **Store<sup>2</sup>** → Store is a **Business account** on the **Platform** where a Store owner can create **Orders**. Sometimes a Store is referred to as **Backoffice**, meaning it's not visible on the **Homepage** of an **Instance** and **Customers** cannot purchase **Products** online from a Store. A Store is also known as a **Client**.
+- **Live orders<sup>2</sup> ~~Dashboard~~** → This area is for viewing **Orders** coming in Live on the **Platform**. Live orders can be viewed in two ways: **Overview** where you can view Live Orders from all **Shops** at once and **Regular view** where you can view Live orders from an individual **Shop**.
+- **Store<sup>3</sup>** → Store is a **Business account** on the **Platform** where a Store owner can create **Orders**. Sometimes a Store is referred to as **Backoffice**, meaning it's not visible on the **Homepage** of an **Instance** and **Customers** cannot purchase **Products** online from a Store. A Store is also known as a **Client**.
 - **Shop ~~Restaurant~~** → Shop is a **Business account** on the **Platform** where **Customers** can place online **Orders** from a selection of **Products** and pay online. A Shop is visible on the **Homepage** of an **Instance**.  A Shop can be anything from *food*, to *clothes*, to *jewelry*, to *homeware* and so on. A Shop is also known as a **Client**.
 - **Task** → A Task is an action created by an **Admin** or **Dispatcher** and fulfilled by a **Courier**. A Task can be a **Pick-up** or a **Drop-off**. Each task has a unique ID.
   - **Pick-up** → A Pick-up is a **Task**. It can exist as an individual action or can be part of an **Order**. A Pick-up is also known as a **Collection**.  
@@ -19,7 +19,7 @@
 ## Users
 - **User/s** → Any kind of user that has log in details and can utilise the **Platform**.  
 - **Admin** → A **User** that has full access to the **Platform**, usually a **Coop member**.  
-- **Dispatcher<sup>3</sup>** →  A **User** that has access to the **Dispatch** being able to create, cancel, modify and assign **Tasks** and **Orders**. A Dispatcher also has access to the overall **Dashboard** and **Live orders**.  
+- **Dispatcher<sup>5</sup>** →  A **User** that has access to the **Dispatch** being able to create, cancel, modify and assign **Tasks** and **Orders**. A Dispatcher also has access to the overall **Dashboard** and **Live orders**.  
 - **Courier** → A **User** that can receive and fulfill **Orders**. A Courier can also be referred to as a **Rider**.
 - **Store owner** → A **User** that is a Store owner and can place orders on their **Store account**.  A Store owner is also referred to as a **Client**.  
 - **Shop owner** → A **User** that is a Shop owner where **Customers** can purchase and pay online **Shop** **Products**.  A Shop owner is also referred to as a **Client**.  
@@ -38,6 +38,7 @@
 
 ---
 <sup>1</sup> The Dashboard is being developed.  
-<sup>2</sup> Mex suggested that we determine our own schema if needed and not follow Schema.org 100%. In that regard, I believe we should keep `Store` as the term for Backoffice accounts.  
-<sup>3</sup> The `Dispatcher` User is yet to be created on the Platform.  
-<sup>4</sup> The term `Delivery` shouldn't be used to refer to a Drop-off.
+<sup>2</sup> The current `Dashboard` under **Orders** could be refactored this way, see issue [#2342](https://github.com/coopcycle/coopcycle-web/issues/2342).  
+<sup>3</sup> Mex suggested that we determine our own schema if needed and not follow Schema.org 100%. In that regard, I believe we should keep `Store` as the term for Backoffice accounts.  
+<sup>4</sup> The `Dispatcher` User is yet to be created on the Platform.  
+<sup>5</sup> The term `Delivery` shouldn't be used to refer to a Drop-off.
